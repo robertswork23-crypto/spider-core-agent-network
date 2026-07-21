@@ -1,0 +1,1 @@
+{"version": 1, "disable_existing_loggers": false, "formatters": {"standard": {"format": "%(asctime)s [%(levelname)s] %(name)s: %(message)s"}}, "handlers": {"file_handler": {"class": "logging.FileHandler", "formatter": "standard", "filename": "app.log", "mode": "w", "encoding": null, "delay": true}}, "loggers": {"": {"level": "DEBUG", "handlers": ["file_handler"]}}}
